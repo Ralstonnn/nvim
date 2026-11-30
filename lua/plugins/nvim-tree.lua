@@ -10,6 +10,12 @@ return {
       { "<leader>nt", "<cmd>NvimTreeToggle<cr>", desc = "NvimTree Toggle" },
       { "<leader>nf", "<cmd>NvimTreeFindFile<cr>", desc = "NvimTree Reveal" },
     },
-    opts = {},
+    opts = {
+      view = {
+        width = {
+          min = 30,
+        },
+      },
+    },
   },
 }
