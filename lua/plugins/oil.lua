@@ -97,7 +97,7 @@ return {
     end,
     keys = {
       {
-        "<leader>O",
+        "<leader>o",
         "<cmd>Oil<cr>",
         desc = "Open oil",
       },
