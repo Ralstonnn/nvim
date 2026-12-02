@@ -11,7 +11,7 @@ return {
         { "<leader>tcc", "<cmd>tabclose<CR>", desc = "Close current tab" },
         { "<leader>tn", "<cmd>tabn<CR>", desc = "Go to next tab" },
         { "<leader>tp", "<cmd>tabp<CR>", desc = "Go to previous tab" },
-        { "<leader>tf", "<cmd>tabnew %<CR>", desc = "Open current buffer in new tab" },
+        { "<leader>tf", "<cmd>tab split<CR>", desc = "Open current buffer in new tab" },
         { "<leader>tca", "<cmd>tabonly<CR>", desc = "Close all tabs except current" },
         -- { "<leader>tss", "<cmd>Tabby jump_to_tab<CR>", desc = "Pick a tab" },
         { "<leader>tmp", ":-tabmove<CR>", desc = "Tab move previous" },
