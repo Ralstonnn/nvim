@@ -14,12 +14,14 @@ return {
     input = {
       keys = {
         ["<c-q>"] = { "trouble_open", mode = { "i", "n" } },
+        ["<c-a-s-h>"] = { "toggle_hidden", mode = { "i", "n" } },
       },
     },
     -- result list window
     list = {
       keys = {
         ["<c-q>"] = { "trouble_open", mode = { "i", "n" } },
+        ["<c-a-s-h>"] = { "toggle_hidden", mode = { "i", "n" } },
       },
     },
   },
