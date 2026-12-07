@@ -1,6 +1,11 @@
 return {
   {
     "mason-org/mason-lspconfig.nvim",
+    dependencies = {
+      { "mason-org/mason.nvim", opts = {} },
+      "neovim/nvim-lspconfig",
+      "WhoIsSethDaniel/mason-tool-installer.nvim",
+    },
     opts = {
       ensure_installed = {},
     },
@@ -11,7 +16,6 @@ return {
       local lsps = {
         "vue_ls", -- NOTE: Last working version was 3.0.1 with next major update vue 2 support will be dropped
         "vtsls",
-        "svelte",
         "lua_ls",
         "eslint",
         "clangd",
@@ -19,11 +23,12 @@ return {
         "bashls",
         "emmet_ls",
         "tailwindcss",
-        "jdtls",
-        "typos_lsp",
+        -- "typos_lsp", -- Spell checker, didn't like because it missed a lot of misspells
+        "codebook", -- Spell checker
         "docker_compose_language_service",
         "dockerls",
       }
+
 
       if is_nixos or is_nix_darwin then
         vim.lsp.enable(lsps)
@@ -41,20 +46,13 @@ return {
             "stylua", -- Used to format Lua code
             "prettierd",
             "clang-format",
-            "java-debug-adapter",
             "beautysh",
             "cpptools", -- C, CPP, RUST DAP
             "eslint_d",
-            "cspell",
           },
         })
       end
     end,
-    dependencies = {
-      { "mason-org/mason.nvim", opts = {} },
-      "neovim/nvim-lspconfig",
-      "WhoIsSethDaniel/mason-tool-installer.nvim",
-    },
   },
   {
     -- `lazydev` configures Lua LSP for your Neovim config, runtime and plugins
