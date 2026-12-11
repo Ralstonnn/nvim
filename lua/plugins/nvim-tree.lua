@@ -11,11 +11,12 @@ return {
       { "<leader>nf", "<cmd>NvimTreeFindFile<cr>", desc = "NvimTree Reveal" },
     },
     opts = {
-      view = {
-        width = {
-          min = 30,
-        },
-      },
+      -- NOTE: If you set view.width.min and nothing else the nvim-tree will auto-expand
+      -- view = {
+      --   width = {
+      --     min = 30,
+      --   },
+      -- },
     },
   },
 }
