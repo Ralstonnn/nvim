@@ -9,7 +9,9 @@ return {
       local keys = {
         { "<leader>to", "<cmd>tabnew<CR>", desc = "Open new tab" },
         { "<leader>tci", "<cmd>tabclose<CR>", desc = "Close current tab" },
+        { "L", "<cmd>tabn<CR>", desc = "Go to next tab" },
         { "<leader>tn", "<cmd>tabn<CR>", desc = "Go to next tab" },
+        { "H", "<cmd>tabp<CR>", desc = "Go to previous tab" },
         { "<leader>tp", "<cmd>tabp<CR>", desc = "Go to previous tab" },
         { "<leader>tf", "<cmd>tab split<CR>", desc = "Open current buffer in new tab" },
         { "<leader>tco", "<cmd>tabonly<CR>", desc = "Close all tabs except current" },
