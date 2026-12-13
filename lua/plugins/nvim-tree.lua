@@ -11,12 +11,18 @@ return {
       { "<leader>nf", "<cmd>NvimTreeFindFile<cr>", desc = "NvimTree Reveal" },
     },
     opts = {
-      -- NOTE: If you set view.width.min and nothing else the nvim-tree will auto-expand
-      -- view = {
-      --   width = {
-      --     min = 30,
-      --   },
-      -- },
+      on_attach = function(bufnr)
+        require("nvim-tree.api").map.on_attach.default(bufnr)
+        -- Let the global tab mappings handle Shift+H and Shift+L.
+        vim.keymap.del("n", "H", { buffer = bufnr })
+        vim.keymap.del("n", "L", { buffer = bufnr })
+      end,
+      view = {
+        number = true,
+        relativenumber = true,
+        -- Set only width.min to let nvim-tree auto-expand.
+        -- width = { min = 30 },
+      },
     },
   },
 }
