@@ -21,7 +21,7 @@ return {
         number = true,
         relativenumber = true,
         -- Set only width.min to let nvim-tree auto-expand.
-        -- width = { min = 30 },
+        width = { min = 30 },
       },
     },
   },
